@@ -1,6 +1,8 @@
 # Giza Pyramid Atlas
 
-Rosell Roig, V. L. (2026). Giza Pyramid Atlas (Version 1.0.0) [Interactive research atlas]. https://viroroi.github.io/giza-pyramid-atlas/
+Rosell Roig, V. L. (2026). Giza Pyramid Atlas: Course-by-Course Geometry and Comparative Analysis of Khufu and Khafre (Version 1.0.0) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25626686
+
+All versions · https://doi.org/10.5281/zenodo.25626685
 
 https://orcid.org/0009-0003-8857-9706
 
