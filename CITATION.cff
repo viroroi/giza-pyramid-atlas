@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Please cite this edition and identify the course or dataset consulted."
+type: dataset
+title: "Giza Pyramid Atlas"
+version: "1.0.0"
+authors:
+  - family-names: "Rosell Roig"
+    given-names: "Vicente Luis"
+    orcid: "https://orcid.org/0009-0003-8857-9706"
+abstract: "Interactive atlas of Khufu and Khafre with course measurements and comparative surface profiles."
