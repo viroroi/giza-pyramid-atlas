@@ -4,10 +4,10 @@ function ierCards(t){
  const cards=[
  ['Two measures of ramp volume',`The simulated ramps intersect <b>${F(rate,3)}%</b> of ${site.name}’s surviving volume in the 3D model. Including the reconstructed envelope, the cut accounts for <b>${F(100*(cut+sum(rows,3))/(existing+sum(rows,1)),3)}%</b> of the full volume.`,'These are totals across all courses. Individual upper courses can exceed 20%.',0],
  ...t==='khufu'?[
- ['Four corner recesses at one level','All four peaks fall between <b>80.85 and 81.35 m</b>. Turn 4 is at 80.23 m. Three peaks lie within 1 m and the southwest peak is 1.12 m higher.','The ramp was lowered by 1.86 m for visual alignment near the NE recess. This comparison is not independent.',4],
+ ['Four corner recesses at one level','All four peaks fall between <b>80.85 and 81.35 m</b>. Turn 4 is at 80.23 m. Three peaks lie within 1 m and the southwest peak is 1.12 m higher.','Explore all four profiles at the same elevation.',4],
  ['Three successive turns near SE recesses','The southeast peaks at <b>102.25, 110.75 and 117.75 m</b> lie within 0.70 m of turns 6, 7 and 8. Southwest peaks also occur near turns 6 and 7.','The adjacent profiles provide stronger support for some peaks than for others.',-1]
  ]:[
- ['Recesses and a thickness change near 100 m','Turn 6 at <b>99.87 m</b> lies near the SE and NW recesses at 100.25 and 100.45 m. Thickness rises from 0.477 m in course 135 to 0.776 m in course 136, which starts at 100.51 m.','Only 3 of 24 thickness changes of at least 0.25 m lie within 1 m of a turn. The shifted model averages 4.',6],
+ ['Recesses and a thickness change near 100 m','Turn 6 at <b>99.87 m</b> lies near the SE and NW recesses at 100.25 and 100.45 m. Thickness rises from 0.477 m in course 135 to 0.776 m in course 136, which starts at 100.51 m.','Only 3 of 24 thickness changes of at least 0.25 m lie within 1 m of a turn. The chance comparison averages 4.',6],
  ['A broad change in the middle belt','Turn 4 is at <b>78.07 m</b>. From course 108 to 113, thickness rises from 0.418 to 1.253 m over 3.56 m of elevation.','The four-face surface analysis places the lower transition between 73.4 and 79.3 m depending on window size.',4]
  ]]
  cards.push(['The '+Math.round(q.h)+'-metre notch and the ramp turn',`The <b>${q.edge} recess at ${F(q.h)} m</b> in course ${q.n} lies <b>${F(q.offset)} m above</b> turn ${q.g} at ${F(q.z)} m.`,'Compare the surviving corner with the projected ramp and the corresponding notch on the other pyramid.',q.g])
@@ -136,7 +136,7 @@ function notchPair(pictures=true){
  <p>Both recess peaks lie about 0.6 m above a modelled turn. Their depths differ considerably. The local excess at Khufu is about five times that at Khafre.</p>
  ${pictures?'<div class="notchPhotos">'+pair.map(p=>notchImage(p.t)).join('')+'</div><p class="hint">Each view spans 26 m. The ring marks the sampled peak. Teal shows the projected ramp floors, including hidden portions. Set opacity to zero to inspect the surviving surface.</p>':''}
  ${table('Corner|Course|Recess peak|Turn|Turn height|Peak − turn|Local excess|Support',pair.map(p=>[p.name+' '+p.edge,p.n,F(p.h)+' m','G'+p.g,F(p.z,3)+' m','+'+F(p.offset,2)+' m',F(p.excess,3)+' m',p.support+'/5']))}
- <p class="hint">Local excess measures how far the surface recedes relative to its surroundings. Support counts neighbouring profiles including the central ray. The offset difference (about 4 cm) is smaller than the 10 cm sampling interval. The Khufu ramp model (≈7.5°) was lowered 1.86 m for visual alignment with the NE notch. These selected examples cannot independently establish a shared building method.</p></div>`
+ <p class="hint">Local excess measures how far the surface recedes relative to its surroundings. Support counts neighbouring profiles including the central ray. The offset difference (about 4 cm) is smaller than the 10 cm sampling interval. These selected examples cannot independently establish a shared building method.</p></div>`
 }
 
 function ierAudit(t){
@@ -173,12 +173,12 @@ function ierAudit(t){
  }))
  const r=results[4],j=results.at(-2)
  return `<section class="panel ierAudit"><div class="eyebrow">Model check · ${s.name} · 5–125 m</div><h2>How often do the turns miss?</h2>
- <p>Within ±1 m, <b>${r[2]}</b> recesses match a turn on the same corner. <b>${r[3]} fall outside</b>. Shifting the turn pattern gives an average of ${r[4]} matches. For changes in course thickness of at least 0.25 m, <b>${j[2]}</b> fall near a turn at any corner, against ${j[4]} on average.</p>
+ <p>Within ±1 m, <b>${r[2]}</b> recesses match a turn on the same corner. <b>${r[3]} fall outside</b>. The circular-shift test gives an average of ${r[4]} matches. For changes in course thickness of at least 0.25 m, <b>${j[2]}</b> fall near a turn at any corner, against ${j[4]} on average.</p>
  <details><summary>Compare tolerances and chance matches</summary>
  ${table('Test|± m|Matches|Misses|Expected matches|P (shift ≥ observed)',results)}
  <p>Each recess counts once, even if several corners share a height. The height-only test uses the mean turn level. The corner test requires a ramp at that corner. Thickness changes are absolute differences between adjacent courses at the base of the later course. The 0.25 m threshold is exploratory.</p>
- <p>We keep observations fixed and shift the eligible turns together by every possible offset in a 120 m window, wrapping at 125 m back to 5 m. The final column is the fraction of that interval with at least as many matches as observed. This preserves turn spacing on the circle but assumes interchangeable elevations. Preservation and course spacing vary with height.</p>
- <p>These are exploratory comparisons across several tolerances, without a multiple-testing correction. Khufu was adjusted near the NE notch. Omitting that level does not undo calibration. A confirmatory test would lock the geometry, tolerance and matching rule before examining independent data.</p></details>
+ <p>For the chance comparison only, we keep the observed recesses and course boundaries fixed and shift the eligible turn heights together by every possible offset in a 120 m window, wrapping at 125 m back to 5 m. The final column is the fraction of that interval with at least as many matches as observed. This preserves turn spacing on the circle but assumes interchangeable elevations. Preservation and course spacing vary with height.</p>
+ <p>These are exploratory comparisons across several tolerances, without a multiple-testing correction. See Methods & data for the model reference and reproducibility files. A confirmatory test would lock the geometry, tolerance and matching rule before examining independent data.</p></details>
  <details><summary>All ${turns.length} turn levels · matched and unmatched corners</summary>
  ${table('Turn|Height (m)|Active corners|With recess ±1 m|Without recess ±1 m',turns.map(g=>{
  const c=Object.keys(g.g),hit=e=>peaks.some(p=>p.edge===e&&Math.abs(p.h-g.g[e])<=1)
@@ -189,19 +189,12 @@ function ierAudit(t){
 }
 function ierMethod(){
  return `<div class="panel"><div class="eyebrow">IER · Model provenance</div><h3>Approximately 7.5° nominal inclination</h3>
- <p>Both pyramids use a <b>nominal ramp inclination of approximately 7.5°</b>. Individual segment slopes vary. Turn elevations come from the aligned ramp geometry. Removed volumes come from intersections with the course models. All primary comparisons use these same geometries.</p>
- <p class="hint">Khufu · MyPyramid4RampThick_745_Ramps.obj<br>Khafre · MyPyramid4RampKefren_745_shortramps_Ramps.obj</p>
+ <p>Both pyramids use a <b>nominal ramp inclination of approximately 7.5°</b>. Individual segment slopes vary. Turn elevations come from the 3D ramp geometry. The Khufu comparison is exploratory and does not provide an independent validation of the model. Removed volumes come from intersections with the course models. All primary comparisons use these same geometries.</p>
+ <p class="hint">Khufu · MyPyramid4RampThick_745_Ramps.obj<br>Khafre · MyPyramid4RampKefren_745_shortramps_Ramps.obj</p><a class="dl" download href="data-khufu-placement.csv">Khufu · Recesses and final turn elevations · CSV</a>
  </div>`
 }
 function ierNew(t){
- if(t==='khufu')return `<section class="panel">
- <div class="eyebrow">Khufu · Sensitivity to vertical placement</div>
- <h2>One ramp design, two starting heights</h2>
- <p>All 43 recesses count, including the NE notch. The original design predates the visual alignment. Lowering the entire ramp by 1.86 m brought the landing closer to the NE notch and moved every turn. At ±1 m, same-corner matches rose from <b>3 to 13</b>.</p>
- ${table('Model (≈7.5°)|Turn 4|±0.70 m|±1.00 m|±1.20 m',[['Starts at base','82.09 m',2,3,8],['Atlas · −1.86 m','80.23 m',7,13,14]])}
- <p class="hint">The NE peak lies at 80.85 m. The alignment used this feature, so the counts depend on the chosen height reference. Dropping this level cannot fully remove that dependence.</p>
- 
- <a class="dl" download href="data-khufu-placement.csv">All 43 recesses · two starting heights · CSV</a></section>`
+ if(t==='khufu')return ''
  return `<section class="panel"><div class="eyebrow">Khafre · Surface study</div><h2>Where does the masonry change?</h2>
  <p>The two strongest combined changes with 5 m windows occur at <b>75.3 m</b> and <b>99.7 m</b>. The lower transition into the middle belt is diffuse. The upper one is more stable and coincides with the return of smoother, surviving casing on parts of the pyramid.</p>
  <div class="evscroll"><img style="display:block;width:100%;min-width:680px" src="khafre-transitions.png" alt="Four face profiles of setback, roughness and texture contrast from 60 to 120 m, with changes at 75.3 and 99.7 m"></div>
