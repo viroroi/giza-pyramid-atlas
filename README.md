@@ -6,7 +6,7 @@ An interactive research atlas by Vicente Luis Rosell Roig. Browse masonry course
 
 ## Citation
 
-Rosell Roig, V. L. (2026). Giza Pyramid Atlas: Course-by-Course Geometry and Comparative Analysis of Khufu and Khafre (Version 1.0.0) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25626686
+Rosell Roig, V. L. (2026). Giza Pyramid Atlas: Course-by-Course Geometry and Comparative Analysis of Khufu and Khafre (Version 1.1.0) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25768163
 
 All versions · https://doi.org/10.5281/zenodo.25626685
 

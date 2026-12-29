@@ -1,10 +1,10 @@
-Rosell Roig, V. L. (2026). Giza Pyramid Atlas: Course-by-Course Geometry and Comparative Analysis of Khufu and Khafre (Version 1.0.0) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25626686
+Rosell Roig, V. L. (2026). Giza Pyramid Atlas: Course-by-Course Geometry and Comparative Analysis of Khufu and Khafre (Version 1.1.0) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25768163
 
 All versions · https://doi.org/10.5281/zenodo.25626685
 
 Keep this attribution with extracts and downloaded profiles. Record the pyramid, course, section, azimuth and file name where applicable. Heights are metres above the local base. Files containing -ier are simulations.
 
-Giza Pyramid Atlas  /  1.0.0  /  Public edition
+Giza Pyramid Atlas  /  1.1.0  /  Public edition
 
 Source geometry adapted from UNESCO World Heritage, Dive into Heritage, Item EGY_001: Memphis and its Necropolis. Original geometry copyright: Integra Tecnologia.
 https://diveintoheritage.unesco.org/

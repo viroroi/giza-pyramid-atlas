@@ -2,10 +2,10 @@ cff-version: 1.2.0
 message: "Please cite this edition and identify the course or dataset consulted."
 type: dataset
 title: "Giza Pyramid Atlas: Course-by-Course Geometry and Comparative Analysis of Khufu and Khafre"
-doi: "10.5281/zenodo.25626686"
-date-released: 2026-12-25
+doi: "10.5281/zenodo.25768163"
+date-released: 2026-12-29
 url: "https://viroroi.github.io/giza-pyramid-atlas/"
-version: "1.0.0"
+version: "1.1.0"
 authors:
   - family-names: "Rosell Roig"
     given-names: "Vicente Luis"
