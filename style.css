@@ -4,3 +4,29 @@
 
 .credits code,.credits p,.credits li{overflow-wrap:anywhere}.credits p{max-width:90ch}.credits .pair{scroll-margin:20px}@media(max-width:1250px){.head{justify-content:center}nav{gap:14px}}
 .findings{padding:34px 0 8px}.finding{border-top:2px solid #b38a4c;padding:13px 0}.finding h3{font-size:24px}.finding p{font-size:16px}.finding svg{width:100%;display:block;max-width:400px}.terms dt{font-weight:bold;color:#086960}.terms dd{margin:4px 0 16px}.intro-links{display:flex;flex-wrap:wrap;gap:16px}.head nav{gap:16px}nav a[lang]{color:#ffda99}html:not(.interactive) .only-js{display:none}
+
+.ierRates .stats>div:first-child{background:#fff2ec;border-left:4px solid #ac442b}.ierRates .stats>div:first-child :is(small,b){color:#943b24}.ierRates .stats small{line-height:1.35}
+
+.ierRates .stats{overflow:hidden}
+.ierRates .stats>div:nth-child(n+5){border-top:1px solid var(--hair)}
+.ierRates .stats>div:nth-child(2) b{color:#943b24}
+.ierRates .stats b{font-size:clamp(20px,1.9vw,29px)}
+@media(max-width:1050px){.ierRates .stats{grid-template-columns:repeat(2,minmax(0,1fr))}.ierRates .stats>div:nth-child(n+3){border-top:1px solid var(--hair)}}
+@media(max-width:440px){.ierRates .stats b{font-size:17px}.ierRates .stats small{font-size:13px}}
+
+
+.ierFindings{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:20px 0}
+.ierFindings article{display:flex;flex-direction:column;background:#fff;border:1px solid #cbd9d3;border-top:4px solid #00766c;border-radius:10px;padding:20px}
+.ierFindings small{color:#006e68;font-weight:700;letter-spacing:1px;text-transform:uppercase}
+.ierFindings h3{margin:12px 0 0;font:normal 26px/1.16 Georgia}
+.ierFindings p{margin:12px 0 0}
+.ierFindings .hint{padding-bottom:18px}
+.ierFindings button.btn{margin-top:auto;align-self:start;background:#006e68;color:white;cursor:pointer}
+.ierFindings button.btn:hover{background:#104144}
+.ev{background:white;padding:16px;line-height:1.55}
+.evtools{display:flex;flex-wrap:wrap;gap:12px;align-items:center;background:white;position:sticky;top:0;z-index:2;padding:10px 0;border-bottom:1px solid #dfe8e4}
+.evtools label{font-weight:bold;cursor:pointer}
+.evtools input{width:auto;accent-color:currentColor}
+.evscroll{overflow:auto}
+.evscroll svg{display:block;width:100%;min-width:740px;font:14px Arial,sans-serif}
+@media(max-width:900px){.ierFindings{grid-template-columns:1fr}.ev{padding:9px}}

@@ -1,0 +1,13 @@
+.notchPic{margin:0 auto;width:100%;max-width:820px}
+.notchPic svg{display:block;width:100%;height:auto;border-radius:10px;overflow:hidden}
+.notchPic figcaption,.notchPic label{display:flex;align-items:center;gap:10px;flex-wrap:wrap;justify-content:space-between;font-size:14px;padding:5px 0}
+.notchPic input{width:125px;accent-color:#00766c}
+.notchPair{margin:22px 0}
+.notchPhotos{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.notchPair .scroll{overflow:auto}
+.notchPair table{min-width:715px}
+.notchPair .hint{font-size:14px;color:#496563}
+.ierFindings article.notchFeature{grid-column:1/-1;display:grid;grid-template-columns:40% 1fr;column-gap:26px;align-content:center;background:#f3f7f3;border-top-color:#bd812b}
+.notchFeature img{grid-row:1/6;width:100%;align-self:center;border-radius:8px}
+.notchFeature button{justify-self:start}
+@media(max-width:760px){.notchPhotos{grid-template-columns:1fr}.ierFindings article.notchFeature{display:flex}.notchFeature img{margin-bottom:16px}}
