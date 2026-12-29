@@ -30,3 +30,10 @@
 .evscroll{overflow:auto}
 .evscroll svg{display:block;width:100%;min-width:740px;font:14px Arial,sans-serif}
 @media(max-width:900px){.ierFindings{grid-template-columns:1fr}.ev{padding:9px}}
+.hero .visual.duo{width:100%;aspect-ratio:1.85}
+.duo img{position:absolute;width:65%;left:0;top:0}
+.duo img+img{left:34%;top:10%}
+.ierAudit summary{cursor:pointer;color:#00665f;padding:12px 0;font-weight:600}
+.ierAudit details{border-top:1px solid #d5dfda}
+.ierAudit details[open]{padding-bottom:14px}
+@media(max-width:480px){.visual.duo .cap{font-size:9px;letter-spacing:0;left:1%}}
